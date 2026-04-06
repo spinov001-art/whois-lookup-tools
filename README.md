@@ -43,6 +43,11 @@ for event in data.get('events', []):
 
 **Email:** Spinov001@gmail.com | **Portfolio:** [spinov001-art.github.io](https://spinov001-art.github.io)
 
+
+---
+
+**Built by a developer who scrapes for a living.** 78 scrapers on [Apify Store](https://apify.com/knotless_cadence) | 400+ weekly clones on [awesome-web-scraping](https://github.com/spinov001-art/awesome-web-scraping-2026). Need data from any website? Get a custom scraper in 48 hours — $100 flat rate. Email **spinov001@gmail.com**
+
 ## License
 
 MIT
